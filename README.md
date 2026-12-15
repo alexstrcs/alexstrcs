@@ -15,7 +15,7 @@
 
 ### 👨‍💻 Sobre mim
 
-- 💼 5+ anos com software ERP (3+ como desenvolvedor); hoje na **TAGAT FoodTech**, modernizando o ERP agroindustrial SAG (~500 telas e relatórios redesenhados)
+- 💼 7+ anos com software ERP (5+ como desenvolvedor); hoje na **TAGAT FoodTech**, modernizando o ERP agroindustrial SAG (~500 telas e relatórios redesenhados)
 - 🧾 Experiência com NF-e, conhecimento de transporte, integrações bancárias e ~100 relatórios SQL sob medida
 - 🔭 Construindo a **[ERP Orders API](https://github.com/alexstrcs/erp-orders-api)**: API REST em .NET 10 com 16 endpoints, 40 testes automatizados e CI no GitHub Actions
 - 🎯 Aberto a vagas de back-end e bancos de dados, inclusive remotas
